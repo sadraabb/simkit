@@ -2,7 +2,7 @@
 
 A lightweight Python simulation toolkit built on [SimPy](https://simpy.readthedocs.io/) with seedable RNG, wait-time tracking, and [Rich](https://github.com/Textualize/rich) terminal reports.
 
-> Status: v0.1.0 (Work in progress)
+> Status: v0.1.1 (Work in progress)
 
 ## Features
 
