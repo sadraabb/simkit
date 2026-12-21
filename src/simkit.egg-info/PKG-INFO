@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: simkit
+Version: 0.1.0
+Summary: A lightweight simulation and statistics toolkit built on SimPy
+Requires-Python: >=3.9
+Requires-Dist: simpy>=4.0
