@@ -6,6 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "py-SimKit"
 version = "0.1.0"
 description = "A lightweight simulation and statistics toolkit built on SimPy"
+readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
     "simpy>=4.0",
